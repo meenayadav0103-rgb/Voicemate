@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+      padding: 0;
+        box-sizing: border-box;
+        }
+
+        body {
+          background: #050b18;
+            color: #f4f8ff;
+              font-family: Arial, sans-serif;
+                min-height: 100vh;
+                }
+
+                .dashboard {
+                  width: min(100%, 850px);
+                    margin: auto;
+                      padding: 28px 22px;
+                      }
+
+                      .topbar {
+                        display: flex;
+                          justify-content: space-between;
+                            align-items: center;
+                              gap: 12px;
+                              }
+
+                              .brand {
+                                display: flex;
+                                  align-items: center;
+                                    gap: 12px;
+                                    }
+
+                                    .brand-icon {
+                                      width: 48px;
+                                        height: 48px;
+                                          display: grid;
+                                            place-items: center;
+                                              border-radius: 15px;
+                                                background: linear-gradient(135deg, #087cff, #00d9ff);
+                                                  font-size: 26px;
+                                                    font-weight: bold;
+                                                    }
+
+                                                    .brand h1 {
+                                                      font-size: 21px;
+                                                      }
+
+                                                      .brand p, .status {
+                                                        font-size: 9px;
+                                                          color: #70bfff;
+                                                            letter-spacing: 1px;
+                                                              margin-top: 5px;
+                                                              }
+
+                                                              .welcome {
+                                                                margin-top: 65px;
+                                                                }
+
+                                                                .eyebrow {
+                                                                  color: #00d9ff;
+                                                                    font-size: 12px;
+                                                                      letter-spacing: 2px;
+                                                                      }
+
+                                                                      .welcome h2 {
+                                                                        font-size: clamp(36px, 7vw, 58px);
+                                                                          line-height: 1.15;
+                                                                            margin: 18px 0;
+                                                                            }
+
+                                                                            .welcome h2 span {
+                                                                              color: #00c8ff;
+                                                                              }
+
+                                                                              .subtitle {
+                                                                                color: #9baec7;
+                                                                                  line-height: 1.7;
+                                                                                    max-width: 450px;
+                                                                                    }
+
+                                                                                    .mic-section {
+                                                                                      position: relative;
+                                                                                        display: grid;
+                                                                                          justify-items: center;
+                                                                                            margin: 55px 0;
+                                                                                            }
+
+                                                                                            .mic-button {
+                                                                                              width: 112px;
+                                                                                                height: 112px;
+                                                                                                  border-radius: 50%;
+                                                                                                    border: 2px solid #20caff;
+                                                                                                      background: linear-gradient(145deg, #0757a8, #071b38);
+                                                                                                        box-shadow: 0 0 35px #007bff55;
+                                                                                                          color: white;
+                                                                                                            font-size: 42px;
+                                                                                                              cursor: pointer;
+                                                                                                              }
+
+                                                                                                              #micStatus {
+                                                                                                                margin-top: 22px;
+                                                                                                                  color: #71caff;
+                                                                                                                    font-size: 11px;
+                                                                                                                      letter-spacing: 2px;
+                                                                                                                      }
+
+                                                                                                                      .command-card {
+                                                                                                                        padding: 22px;
+                                                                                                                          border: 1px solid #173b60;
+                                                                                                                            border-radius: 20px;
+                                                                                                                              background: #0b1729;
+                                                                                                                              }
+
+                                                                                                                              .command-card label {
+                                                                                                                                display: block;
+                                                                                                                                  color: #7ccfff;
+                                                                                                                                    font-size: 12px;
+                                                                                                                                      margin-bottom: 12px;
+                                                                                                                                      }
+
+                                                                                                                                      .command-card input {
+                                                                                                                                        width: 100%;
+                                                                                                                                          padding: 15px;
+                                                                                                                                            border: 1px solid #254768;
+                                                                                                                                              border-radius: 10px;
+                                                                                                                                                background: #07101e;
+                                                                                                                                                  color: white;
+                                                                                                                                                    font-size: 15px;
+                                                                                                                                                    }
+
+                                                                                                                                                    .command-card button {
+                                                                                                                                                      width: 100%;
+                                                                                                                                                        margin-top: 12px;
+                                                                                                                                                          padding: 14px;
+                                                                                                                                                            border: 0;
+                                                                                                                                                              border-radius: 10px;
+                                                                                                                                                                background: #087cff;
+                                                                                                                                                                  color: white;
+                                                                                                                                                                    font-weight: bold;
+                                                                                                                                                                      font-size: 15px;
+                                                                                                                                                                      }
+
+                                                                                                                                                                      .quick-actions {
+                                                                                                                                                                        margin-top: 35px;
+                                                                                                                                                                        }
+
+                                                                                                                                                                        .quick-actions h3 {
+                                                                                                                                                                          color: #85cfff;
+                                                                                                                                                                            font-size: 13px;
+                                                                                                                                                                              letter-spacing: 2px;
+                                                                                                                                                                                margin-bottom: 17px;
+                                                                                                                                                                                }
+
+                                                                                                                                                                                .action-grid {
+                                                                                                                                                                                  display: grid;
+                                                                                                                                                                                    grid-template-columns: repeat(2, 1fr);
+                                                                                                                                                                                      gap: 13px;
+                                                                                                                                                                                      }
+
+                                                                                                                                                                                      .action {
+                                                                                                                                                                                        display: flex;
+                                                                                                                                                                                          align-items: center;
+                                                                                                                                                                                            gap: 12px;
+                                                                                                                                                                                              padding: 20px;
+                                                                                                                                                                                                background: #0b1729;
+                                                                                                                                                                                                  border: 1px solid #173b60;
+                                                                                                                                                                                                    border-radius: 14px;
+                                                                                                                                                                                                      color: white;
+                                                                                                                                                                                                        font-size: 20px;
+                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                        .action span {
+                                                                                                                                                                                                          font-size: 14px;
+                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                          footer {
+                                                                                                                                                                                                            text-align: center;
+                                                                                                                                                                                                              color: #536d8b;
+                                                                                                                                                                                                                font-size: 10px;
+                                                                                                                                                                                                                  margin-top: 50px;
+                                                                                                                                                                                                                    letter-spacing: 2px;
+                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                    button:focus-visible, input:focus-visible {
+                                                                                                                                                                                                                      outline: 3px solid #00d9ff;
+                                                                                                                                                                                                                        outline-offset: 4px;
+                                                                                                                                                                                                                        }
+}
